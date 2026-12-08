@@ -32,6 +32,18 @@ E as duas ferramentas que operam as contas pela API oficial:
 | [meta-ads/](meta-ads/README.md) | relatório, campanha, público, anúncio e edição em massa no Facebook e no Instagram |
 | [google-ads/](google-ads/README.md) | relatório, planejador de palavras, campanha de pesquisa e negativas no Google |
 
+## Criativo em vídeo: as skills de edição
+
+Para transformar uma gravação em anúncio (cortar, tirar pausas, legendar, texto animado, motion em HyperFrames,
+efeito sonoro), use as skills do kit irmão de edição de vídeo, **[edicao-video-kit-aluno](https://github.com/plasdigital/edicao-video-kit-aluno)**:
+`preparar-computador`, `transcrever-video`, `cortar-video` e `conferir-video`, com o HyperFrames instalado da fonte
+oficial. Peça aqui mesmo: *"quero editar um vídeo para anúncio"*. O agente baixa o kit de vídeo ao lado deste,
+com o seu "sim".
+
+```bash
+git clone https://github.com/plasdigital/edicao-video-kit-aluno.git ../edicao-video-kit-aluno
+```
+
 ## O que você precisa ter
 
 Não precisa decorar esta tabela: no primeiro "oi", o agente roda o `verificar.mjs`, confere o seu PC e te mostra o

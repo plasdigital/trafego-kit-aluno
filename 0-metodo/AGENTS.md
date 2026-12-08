@@ -53,6 +53,7 @@ escolha e o resultado, para virar aprendizado também.
 | "faz o planejamento do Google/Meta", estrutura de campanha, verba | [docs/planejamento.md](docs/planejamento.md) | o plano, para o cliente ver antes de gastar |
 | criar, revisar ou aprovar anúncio com o cliente (copy, oferta, o que pode e não pode) | [docs/anuncios.md](docs/anuncios.md) | anúncio no checklist, aprovado antes de subir |
 | "que criativo eu faço?", roteiro, ganchos | [docs/criativos.md](docs/criativos.md) · [docs/acervo-criativos.md](docs/acervo-criativos.md) | 4 a 6 conceitos de famílias diferentes, com roteiro e ganchos |
+| "edita esse vídeo para anúncio", corte, motion, HyperFrames | o kit irmão de edição de vídeo: [../AGENTS.md](../AGENTS.md#edição-de-vídeo-o-kit-irmão) | o vídeo editado, depois do roteiro deste método |
 | landing page, formulário que filtra o lead | [docs/formulario-inteligente.md](docs/formulario-inteligente.md) | as 10 peças do formulário |
 | "analisa as métricas / a campanha / os leads" | [docs/analise-funil.md](docs/analise-funil.md) | o funil do anúncio à venda, degrau por degrau |
 | "por que esse criativo funcionou?", lead a lead, quem compra | [docs/diagnostico-criativo.md](docs/diagnostico-criativo.md) | o mapa dos criativos |

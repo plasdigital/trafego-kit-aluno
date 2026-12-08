@@ -53,6 +53,21 @@ Rode o `verificar.mjs` de novo sempre que um comando falhar por programa ausente
 | painel dos leads: do anúncio à venda | [0-metodo/docs/analise-funil.md](0-metodo/docs/analise-funil.md) | método pronto; o painel, em breve |
 | operar a conta do **Meta Ads**: relatório, campanha, público, anúncio, edição em massa | [meta-ads/](meta-ads/AGENTS.md) | pronto |
 | operar a conta do **Google Ads**: relatório, palavra-chave, campanha, negativa | [google-ads/](google-ads/AGENTS.md) | pronto |
+| **editar vídeo para criativo**: cortar, tirar pausas, legenda, texto animado, motion HyperFrames, efeito sonoro | kit irmão [edicao-video-kit-aluno](https://github.com/plasdigital/edicao-video-kit-aluno) (veja abaixo) | pronto |
+
+### Edição de vídeo: o kit irmão
+
+As skills de edição de vídeo (`preparar-computador`, `transcrever-video`, `cortar-video`, `conferir-video`; o
+HyperFrames se instala da fonte oficial) moram no kit irmão, que muda junto com elas. Quando o dono pedir para
+editar um vídeo, um criativo ou um anúncio em vídeo:
+
+1. Veja se `../edicao-video-kit-aluno` existe. Se não, com o "sim" dele, rode
+   `git clone https://github.com/plasdigital/edicao-video-kit-aluno.git ../edicao-video-kit-aluno`. Se já existe,
+   `git -C ../edicao-video-kit-aluno pull`.
+2. Leia `../edicao-video-kit-aluno/AGENTS.md` e a skill da etapa em `../edicao-video-kit-aluno/.claude/skills/<skill>/SKILL.md`
+   (Codex: `.agents/skills/`) e siga como se fosse daqui. As regras deste kit continuam valendo.
+3. Antes de editar, leia [0-metodo/docs/criativos.md](0-metodo/docs/criativos.md): o roteiro e o gancho do anúncio
+   saem do método; a edição é o kit de vídeo.
 
 **Antes de planejar, criar ou analisar, leia o documento do `0-metodo/` daquela etapa.** Ele é a régua; as pastas de
 API são o comando. O que está "em breve" é o código pronto: diga isso ao dono e faça pelo método.
